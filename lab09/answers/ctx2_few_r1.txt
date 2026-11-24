@@ -1,0 +1,69 @@
+```json
+[
+  {
+    "subject": "layered city skyline horizon made of geometric shapes",
+    "setting": "abstract minimal background with stacked horizontal layers",
+    "style": "minimal geometric",
+    "lighting": "soft even light",
+    "palette": [
+      "teal",
+      "orange"
+    ],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "night city skyline with glowing windows seen from a rooftop",
+    "setting": "rooftop edge overlooking a dark city at night",
+    "style": "flat vector illustration",
+    "lighting": "dim night light, glowing windows",
+    "palette": [
+      "blue",
+      "purple",
+      "black"
+    ],
+    "composition": "wide negative space",
+    "avoid": []
+  },
+  {
+    "subject": "bike lanes and a tram and bus on a city street",
+    "setting": "empty modern city street",
+    "style": "flat vector illustration",
+    "lighting": "bright daylight",
+    "palette": [
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "people"
+    ]
+  },
+  {
+    "subject": "city courtyards with green rooftop gardens",
+    "setting": "residential block with courtyards and green roofs",
+    "style": "isometric 3D render",
+    "lighting": "warm morning light",
+    "palette": [
+      "green",
+      "yellow"
+    ],
+    "composition": "top-down",
+    "avoid": []
+  },
+  {
+    "subject": "old brick building facades along a quiet street",
+    "setting": "historic old city district at sunset",
+    "style": "watercolor",
+    "lighting": "warm sunset light",
+    "palette": [
+      "red",
+      "orange",
+      "purple"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  }
+]
+```

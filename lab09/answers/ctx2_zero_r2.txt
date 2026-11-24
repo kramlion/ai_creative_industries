@@ -1,0 +1,69 @@
+```json
+[
+  {
+    "subject": "layered city skyline made of geometric shapes",
+    "setting": "abstract square podcast cover background",
+    "style": "minimal geometric",
+    "lighting": "soft even flat light",
+    "palette": [
+      "teal",
+      "orange"
+    ],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "glowing windows of buildings in a night city",
+    "setting": "view from a rooftop over the dark city",
+    "style": "photorealistic",
+    "lighting": "dark night sky, glowing windows",
+    "palette": [
+      "blue",
+      "purple",
+      "black"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  },
+  {
+    "subject": "bike lanes and public transport buses and trams",
+    "setting": "bright city street with transit lines",
+    "style": "flat vector illustration",
+    "lighting": "bright daylight",
+    "palette": [
+      "teal",
+      "yellow",
+      "red"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "people"
+    ]
+  },
+  {
+    "subject": "courtyards and green roofs of city buildings",
+    "setting": "residential neighborhood seen from above",
+    "style": "flat vector illustration",
+    "lighting": "warm morning light",
+    "palette": [
+      "green",
+      "yellow"
+    ],
+    "composition": "top-down",
+    "avoid": []
+  },
+  {
+    "subject": "brick facades of old district houses",
+    "setting": "narrow street in an old city quarter",
+    "style": "watercolor",
+    "lighting": "warm sunset light",
+    "palette": [
+      "red",
+      "orange",
+      "purple"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  }
+]
+```

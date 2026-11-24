@@ -1,0 +1,17 @@
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+/user/.user_venvs/py3.11/lib/python3.11/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Cannot initialize model with low cpu memory usage because `accelerate` was not found in the environment. Defaulting to `low_cpu_mem_usage=False`. It is strongly recommended to install `accelerate` for faster and less memory-intense model loading. You can do so with: 
+```
+pip install accelerate
+```
+.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Fetching 12 files:  17%|█▋        | 2/12 [00:00<00:01,  8.55it/s]Fetching 12 files:  42%|████▏     | 5/12 [00:00<00:00, 15.69it/s]Fetching 12 files:  67%|██████▋   | 8/12 [00:00<00:00, 18.60it/s]Fetching 12 files:  83%|████████▎ | 10/12 [00:19<00:00, 18.60it/s]Fetching 12 files:  92%|█████████▏| 11/12 [00:38<00:05,  5.28s/it]Fetching 12 files: 100%|██████████| 12/12 [00:45<00:00,  5.50s/it]Fetching 12 files: 100%|██████████| 12/12 [00:45<00:00,  3.76s/it]
+Loading pipeline components...:   0%|          | 0/5 [00:00<?, ?it/s]Loading pipeline components...:  20%|██        | 1/5 [00:01<00:04,  1.07s/it]Loading pipeline components...:  40%|████      | 2/5 [00:01<00:01,  1.98it/s]Loading pipeline components...:  60%|██████    | 3/5 [00:01<00:00,  2.94it/s]
+Loading weights:   0%|          | 0/372 [00:00<?, ?it/s][A
+Loading weights:  42%|████▏     | 156/372 [00:00<00:00, 1559.40it/s][A
+Loading weights:  84%|████████▍ | 312/372 [00:00<00:00, 1414.19it/s][ALoading weights: 100%|██████████| 372/372 [00:00<00:00, 1605.04it/s]
+Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  2.80it/s]Loading pipeline components...: 100%|██████████| 5/5 [00:02<00:00,  2.42it/s]
+Loading weights:   0%|          | 0/590 [00:00<?, ?it/s]Loading weights:  23%|██▎       | 137/590 [00:00<00:00, 1359.77it/s]Loading weights:  47%|████▋     | 276/590 [00:00<00:00, 1372.69it/s]Loading weights:  70%|███████   | 414/590 [00:00<00:00, 1224.04it/s]Loading weights: 100%|██████████| 590/590 [00:00<00:00, 1548.40it/s]

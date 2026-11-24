@@ -1,0 +1,71 @@
+```json
+[
+  {
+    "subject": "layered city skyline horizon made of geometric shapes",
+    "setting": "abstract square podcast cover background",
+    "style": "minimal geometric",
+    "lighting": "soft flat light",
+    "palette": [
+      "teal",
+      "orange"
+    ],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "night city glowing windows seen from a rooftop",
+    "setting": "rooftop overlooking dark night city under dark sky",
+    "style": "photorealistic",
+    "lighting": "dim night light",
+    "palette": [
+      "blue",
+      "black",
+      "yellow"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  },
+  {
+    "subject": "bike lanes and public transport buses and trams",
+    "setting": "bright city street with bike paths",
+    "style": "flat vector illustration",
+    "lighting": "bright daylight",
+    "palette": [
+      "blue",
+      "yellow",
+      "green"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "people"
+    ]
+  },
+  {
+    "subject": "city courtyards with green rooftop gardens",
+    "setting": "residential block seen from above in morning",
+    "style": "flat vector illustration",
+    "lighting": "warm morning light",
+    "palette": [
+      "green",
+      "yellow"
+    ],
+    "composition": "top-down",
+    "avoid": []
+  },
+  {
+    "subject": "old district street with brick building facades",
+    "setting": "historic old city neighborhood at sunset",
+    "style": "watercolor",
+    "lighting": "warm sunset light",
+    "palette": [
+      "red",
+      "orange",
+      "amber"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  }
+]
+```
+
+Примечание: в пункте 5 я использовал `amber`, поэтому перепроверьте палитру: в списке допустимых цветов он есть, так что это допустимо.

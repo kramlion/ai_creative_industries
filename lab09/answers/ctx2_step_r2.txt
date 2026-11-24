@@ -1,0 +1,77 @@
+**Ключевые элементы**
+
+1. Предмет: слоистый горизонт из геометрических фигур. Стиль: минимализм. Цвета: бирюзовый и оранжевый. Ограничения: нет. Формат квадратный, поэтому композиция центрированная.
+2. Предмет: ночной город с огнями окон. Фон: тёмное небо, вид с крыши. Стиль не задан, выбран фотореализм. Цвета: оранжевый и янтарный запрещены, поэтому синий, чёрный и жёлтый для огней окон. Это ограничение по палитре, а не по полю avoid, поэтому avoid пустой.
+3. Предмет: велодорожки и общественный транспорт. Стиль: яркая плоская иллюстрация. Ограничения: без людей.
+4. Предмет: дворы и зелёные крыши. Композиция: вид сверху. Освещение: тёплое утро. Палитра: ровно зелёный и жёлтый. Стиль не задан, выбрана плоская векторная иллюстрация. Ограничения: нет.
+5. Предмет: старый район с кирпичными фасадами. Освещение: закатный свет. Стиль: акварель. Цвета не заданы, выбраны красный, оранжевый и янтарно-тёплый жёлтый. Ограничения: нет.
+
+```json
+[
+  {
+    "subject": "layered city skyline made of geometric shapes",
+    "setting": "square podcast cover, plain background",
+    "style": "minimal geometric",
+    "lighting": "soft even flat light",
+    "palette": [
+      "teal",
+      "orange"
+    ],
+    "composition": "centered",
+    "avoid": []
+  },
+  {
+    "subject": "night city with glowing windows seen from a rooftop",
+    "setting": "dark night sky above city rooftops",
+    "style": "photorealistic",
+    "lighting": "dim night light, glowing windows",
+    "palette": [
+      "blue",
+      "black",
+      "yellow"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  },
+  {
+    "subject": "bike lanes and public transport on a city street",
+    "setting": "modern city street with bus and tram",
+    "style": "flat vector illustration",
+    "lighting": "bright daylight",
+    "palette": [
+      "teal",
+      "yellow",
+      "orange"
+    ],
+    "composition": "wide negative space",
+    "avoid": [
+      "people"
+    ]
+  },
+  {
+    "subject": "courtyards and green roofs of city buildings",
+    "setting": "residential block seen from above",
+    "style": "flat vector illustration",
+    "lighting": "warm morning light",
+    "palette": [
+      "green",
+      "yellow"
+    ],
+    "composition": "top-down",
+    "avoid": []
+  },
+  {
+    "subject": "old district with brick facades",
+    "setting": "narrow old town street at sunset",
+    "style": "watercolor",
+    "lighting": "warm sunset light",
+    "palette": [
+      "red",
+      "orange",
+      "yellow"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  }
+]
+```

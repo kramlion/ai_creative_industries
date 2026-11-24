@@ -1,0 +1,77 @@
+**Ключевые элементы**
+
+1. Предмет: слоистый горизонт из геометрических фигур. Стиль: минимализм. Цвета: бирюзовый и оранжевый. Ограничения: нет, формат квадратный.
+2. Предмет: ночной город с видом с крыши, тёмное небо, огни окон. Стиль: не задан. Цвета: без оранжевого и янтарного. Ограничения по содержанию («без …»): нет.
+3. Предмет: велодорожки и общественный транспорт. Стиль: яркая плоская иллюстрация. Цвета: не заданы. Ограничения: без людей.
+4. Предмет: дворы и зелёные крыши. Композиция: вид сверху. Освещение: тёплое утро. Цвета: ровно зелёный и жёлтый. Ограничения: нет.
+5. Предмет: старый район с кирпичными фасадами. Освещение: закатный свет. Стиль: акварель. Цвета: не заданы. Ограничения: нет.
+
+```json
+[
+  {
+    "subject": "layered city skyline made of overlapping geometric shapes",
+    "setting": "square podcast cover with simple flat background",
+    "style": "minimal geometric",
+    "lighting": "soft even light",
+    "palette": [
+      "teal",
+      "orange"
+    ],
+    "composition": "symmetrical",
+    "avoid": []
+  },
+  {
+    "subject": "night city skyline with glowing windows seen from a rooftop",
+    "setting": "rooftop edge under a dark night sky",
+    "style": "flat vector illustration",
+    "lighting": "dim night light, glowing windows",
+    "palette": [
+      "blue",
+      "black",
+      "yellow"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  },
+  {
+    "subject": "bike lanes alongside a tram and a city bus",
+    "setting": "sunny city street with bike path and transit stop",
+    "style": "flat vector illustration",
+    "lighting": "bright daylight",
+    "palette": [
+      "teal",
+      "yellow",
+      "pink"
+    ],
+    "composition": "centered",
+    "avoid": [
+      "people"
+    ]
+  },
+  {
+    "subject": "courtyards and green roofs of a residential neighborhood",
+    "setting": "city blocks with gardens and rooftop greenery",
+    "style": "flat vector illustration",
+    "lighting": "warm morning light",
+    "palette": [
+      "green",
+      "yellow"
+    ],
+    "composition": "top-down",
+    "avoid": []
+  },
+  {
+    "subject": "old district street with red brick building facades",
+    "setting": "narrow old town street at sunset",
+    "style": "watercolor",
+    "lighting": "warm sunset glow",
+    "palette": [
+      "red",
+      "orange",
+      "yellow"
+    ],
+    "composition": "rule of thirds",
+    "avoid": []
+  }
+]
+```
