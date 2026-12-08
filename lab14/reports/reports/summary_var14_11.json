@@ -1,0 +1,60 @@
+{
+  "A_steps40": {
+    "content_dist": 0.5906,
+    "style_dist": 0.3745,
+    "ssim": 0.6589,
+    "color_dist": 0.0574,
+    "seconds": 11.5,
+    "evals": 43,
+    "sha256": "26e3aefec2b957b7",
+    "loss_first": [
+      0.0,
+      148404.8
+    ],
+    "loss_last": [
+      1635782.6,
+      9673.6
+    ]
+  },
+  "B_steps80": {
+    "content_dist": 0.5645,
+    "style_dist": 0.3528,
+    "ssim": 0.6154,
+    "color_dist": 0.0501,
+    "seconds": 22.4,
+    "evals": 83,
+    "sha256": "61d1ca5cf2942865",
+    "loss_first": [
+      0.0,
+      148404.8
+    ],
+    "loss_last": [
+      1463065.2,
+      8644.7
+    ]
+  },
+  "A_repeat_steps40": {
+    "content_dist": 0.5906,
+    "style_dist": 0.3745,
+    "ssim": 0.6589,
+    "color_dist": 0.0574,
+    "seconds": 12.1,
+    "evals": 43,
+    "sha256": "26e3aefec2b957b7",
+    "loss_first": [
+      0.0,
+      148404.8
+    ],
+    "loss_last": [
+      1635782.6,
+      9673.6
+    ]
+  },
+  "sha256_match": true,
+  "_env": {
+    "variant": 11,
+    "torch": "2.15.0+cpu",
+    "threads": 4,
+    "timestamp": "2026-12-08 20:38:42"
+  }
+}
