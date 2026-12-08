@@ -3,3 +3,9 @@ __pycache__/
 out/
 structure.md
 *.pyc
+lab13/src/src.rar
+lab13/src/feat13_disc_rect.npz
+*.npz
+*.npy
+*.rar
+*.zip
