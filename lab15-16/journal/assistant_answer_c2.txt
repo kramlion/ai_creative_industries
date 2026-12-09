@@ -1,0 +1,113 @@
+
+[
+
+  {
+
+    "subject": "Geometric city trams along dedicated urban bicycle lanes",
+
+    "setting": "Abstract layered city skyline of clean geometric shapes",
+
+    "style": "minimal geometric",
+
+    "lighting": "soft flat ambient daylight",
+
+    "palette": ["teal", "orange"],
+
+    "composition": "symmetrical",
+
+    "avoid": ["people", "text", "logo"]
+
+  },
+
+  {
+
+    "subject": "Layered residential rooftops with lush geometric rooftop gardens",
+
+    "setting": "Abstract layered city skyline of clean geometric shapes",
+
+    "style": "minimal geometric",
+
+    "lighting": "soft flat ambient daylight",
+
+    "palette": ["teal", "orange"],
+
+    "composition": "symmetrical",
+
+    "avoid": ["people", "text", "logo"]
+
+  },
+
+  {
+
+    "subject": "Geometric city towers with glowing rectangular night windows",
+
+    "setting": "Abstract layered night skyline of clean geometric shapes",
+
+    "style": "minimal geometric",
+
+    "lighting": "warm window glow against cool dusk",
+
+    "palette": ["teal", "orange"],
+
+    "composition": "symmetrical",
+
+    "avoid": ["people", "text", "logo"]
+
+  },
+
+  {
+
+    "subject": "Historic city district buildings with geometric brick facades",
+
+    "setting": "Abstract layered city skyline of clean geometric shapes",
+
+    "style": "minimal geometric",
+
+    "lighting": "soft flat ambient daylight",
+
+    "palette": ["teal", "orange"],
+
+    "composition": "symmetrical",
+
+    "avoid": ["people", "text", "logo"]
+
+  },
+
+  {
+
+    "subject": "Geometric arched bridges spanning an urban river embankment",
+
+    "setting": "Abstract layered city skyline of clean geometric shapes",
+
+    "style": "minimal geometric",
+
+    "lighting": "soft flat ambient daylight",
+
+    "palette": ["teal", "orange"],
+
+    "composition": "symmetrical",
+
+    "avoid": ["people", "text", "logo"]
+
+  },
+
+  {
+
+    "subject": "Geometric city park fountains framed by layered urban buildings",
+
+    "setting": "Abstract layered city skyline of clean geometric shapes",
+
+    "style": "minimal geometric",
+
+    "lighting": "soft flat ambient daylight",
+
+    "palette": ["teal", "orange"],
+
+    "composition": "symmetrical",
+
+    "avoid": ["people", "text", "logo"]
+
+  }
+
+]
+
